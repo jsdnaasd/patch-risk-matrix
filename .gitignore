@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+report.html
+.DS_Store
+playwright-report/
+test-results/
+output/
+.playwright-cli/

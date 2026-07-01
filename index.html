@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Patch Risk Matrix</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f7568'/%3E%3Cpath d='M8 17h16v3H8zm0-6h16v3H8z' fill='white'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./assets/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <div class="editor">
+          <div class="topline">
+            <div>
+              <p class="eyebrow">Autonomous coding-agent review</p>
+              <h1>Patch Risk Matrix</h1>
+            </div>
+            <button id="sampleButton" type="button">Load sample</button>
+          </div>
+          <textarea id="diffInput" spellcheck="false" aria-label="Unified diff input"></textarea>
+          <div class="actions">
+            <button id="analyzeButton" type="button">Analyze diff</button>
+            <button id="clearButton" type="button" class="secondary">Clear</button>
+          </div>
+        </div>
+
+        <aside class="results" aria-live="polite">
+          <div class="score-block">
+            <div id="scoreMeter" class="meter" style="--score: 0">
+              <span id="scoreValue">0</span>
+            </div>
+            <div>
+              <p id="levelText" class="level">Waiting</p>
+              <p id="summaryText">Paste a unified diff or load the sample to see deterministic review signals.</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>Findings</h2>
+            <ul id="findingsList" class="findings"></ul>
+          </div>
+
+          <div class="panel">
+            <h2>Checklist</h2>
+            <ul id="checklist" class="checklist"></ul>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>

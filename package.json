@@ -1,0 +1,24 @@
+{
+  "name": "patch-risk-matrix",
+  "version": "0.1.0",
+  "description": "Deterministic risk matrix and review checklist for autonomous coding-agent diffs.",
+  "type": "module",
+  "bin": {
+    "patch-risk-matrix": "./bin/patch-risk-matrix.js"
+  },
+  "scripts": {
+    "start": "node ./bin/patch-risk-matrix.js --diff samples/agent_patch.diff --format markdown",
+    "demo": "node ./bin/patch-risk-matrix.js --diff samples/agent_patch.diff --format html --out report.html",
+    "test": "node --test",
+    "check": "npm test && node ./bin/patch-risk-matrix.js --diff samples/agent_patch.diff --format json > /tmp/patch-risk-matrix-check.json"
+  },
+  "keywords": [
+    "ai-agents",
+    "coding-agents",
+    "code-review",
+    "llm-evaluation",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT"
+}
